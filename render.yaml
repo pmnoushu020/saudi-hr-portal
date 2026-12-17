@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: saudi-hr-portal
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB_NAME
+        value: saudi_hr_portal
+      - key: HR_SESSION_SECRET
+        generateValue: true
