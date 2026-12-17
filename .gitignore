@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.tmp-test/
+data/
+*.db
+*.db-wal
+*.db-shm
+.env*
+*:Zone.Identifier
+*.xlsx
